@@ -1,0 +1,8 @@
+{
+  "client_id": "https://haissem44.github.io/cimd/client.json",
+  "client_name": "krnpt0s test client",
+  "redirect_uris": ["https://haissem44.github.io/cimd/cb.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
